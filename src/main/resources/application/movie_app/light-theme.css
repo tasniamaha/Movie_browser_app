@@ -1,0 +1,21 @@
+.root {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #000000;
+}
+
+.movie-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+}
+
+.movie-title {
+    -fx-text-fill: #000000;
+}
+
+.movie-year, .movie-duration {
+    -fx-text-fill: #666666;
+}
+
+.movie-poster {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}

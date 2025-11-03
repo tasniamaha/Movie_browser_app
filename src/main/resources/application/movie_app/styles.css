@@ -1,0 +1,200 @@
+.theme-toggle-slider {
+    -fx-pref-width: 60px;
+    -fx-pref-height: 30px;
+    -fx-background-color: #ccc;
+    -fx-background-radius: 15px;
+    -fx-border-color: #999;
+    -fx-border-width: 1px;
+    -fx-padding: 2px;
+}
+
+.theme-toggle-slider .thumb {
+    -fx-pref-width: 26px;
+    -fx-pref-height: 26px;
+    -fx-background-color: #fff;
+    -fx-background-radius: 13px;
+    -fx-border-color: #999;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 1);
+}
+
+.theme-toggle-slider:selected {
+    -fx-background-color: #333;
+}
+
+.theme-toggle-slider:selected .thumb {
+    -fx-translate-x: 30px;
+}
+/* Movie Card Styles */
+.movie-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 1);
+    -fx-padding: 10;
+    -fx-spacing: 8;
+    -fx-pref-width: 180;
+    -fx-cursor: hand;
+}
+
+.movie-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 8, 0, 0, 2;
+}
+
+.movie-poster {
+    -fx-fit-width: 160;
+    -fx-fit-height: 240;
+    -fx-preserve-ratio: true;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 2);
+}
+
+.movie-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-wrap-text: true;
+    -fx-max-width: 160;
+}
+
+.movie-year {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+.movie-genres {
+    -fx-hgap: 5;
+    -fx-vgap: 5;
+}
+
+.genre-label {
+    -fx-background-color: #E3F2FD;
+    -fx-background-radius: 10;
+    -fx-padding: 2 8;
+    -fx-font-size: 10px;
+    -fx-text-fill: #0D47A1;
+}
+
+/* Rating Styles */
+.rating-container {
+    -fx-spacing: 5;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.rating-star {
+    -fx-font-size: 12px;
+    -fx-text-fill: #FFC107;
+}
+
+.rating-value {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+/* Watch Later Button */
+.watch-later-btn {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 5 10;
+    -fx-background-radius: 4;
+}
+
+.watch-later-btn:hover {
+    -fx-background-color: #388E3C;
+}
+/* Movie Card Styles */
+.movie-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 1);
+    -fx-padding: 10;
+    -fx-spacing: 8;
+    -fx-pref-width: 180;
+    -fx-cursor: hand;
+}
+
+.movie-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 8, 0, 0, 2);
+}
+
+.movie-poster {
+    -fx-fit-width: 160;
+    -fx-fit-height: 240;
+    -fx-preserve-ratio: true;
+}
+
+.movie-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-wrap-text: true;
+    -fx-max-width: 160;
+    -fx-alignment: CENTER;
+}
+
+.movie-year {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+.movie-duration {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+/* Search Suggestions */
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #E0E0E0;
+}
+
+.list-cell {
+    -fx-padding: 5 10;
+    -fx-background-color: white;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #F5F5F5;
+}
+/* Movie Details View */
+.details-view {
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.details-poster {
+    -fx-fit-width: 250;
+    -fx-fit-height: 375;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 2);
+}
+
+.details-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.details-meta {
+    -fx-font-size: 14px;
+    -fx-spacing: 10;
+}
+
+.plot-text {
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+}
+
+/* Watchlist View */
+.remove-button {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.remove-button:hover {
+    -fx-background-color: #d32f2f;
+}

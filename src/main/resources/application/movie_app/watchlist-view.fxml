@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import java.net.URL?>
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1">
+    <Label text="Your Watchlist" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-padding: 20 20 10 20;"/>
+
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER">
+        <FlowPane fx:id="watchlistContainer" hgap="20" vgap="20" style="-fx-padding: 10 20 20 20;"/>
+    </ScrollPane>
+
+
+</VBox>
